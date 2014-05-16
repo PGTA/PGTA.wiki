@@ -13,4 +13,4 @@ The purpose of the proposed solution is to remove the need for using pre-recorde
 [https://www7.v1host.com/PGTA/Account.mvc/LogIn](https://www7.v1host.com/PGTA/Account.mvc/LogIn)
 
 ## Jenkins Build System
-[http://keeferdavies.ca:8080](http://keeferdavies.ca:8080)
+[jenkins.keeferdavies.ca](jenkins.keeferdavies.ca)

@@ -8,6 +8,7 @@ The purpose of the proposed solution is to remove the need for using pre-recorde
 * Andrew Dawidek, apdawide@uwaterloo.ca
 * Jordan Cristiano, jfcristi@uwaterloo.ca
 * Stephen(Shi) Shi, stephen.shi7@gmail.com
+
 ## Version One
 [https://www7.v1host.com/PGTA/Account.mvc/LogIn](https://www7.v1host.com/PGTA/Account.mvc/LogIn)
 

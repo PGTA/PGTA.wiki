@@ -9,6 +9,9 @@ The purpose of the proposed solution is to remove the need for using pre-recorde
 * Jordan Cristiano, jfcristi@uwaterloo.ca
 * Stephen(Shi) Shi, stephen.shi7@gmail.com
 
+## HipChat
+[https://pgtagroup.hipchat.com](https://pgtagroup.hipchat.com)
+
 ## Version One
 [https://www7.v1host.com/PGTA/Account.mvc/LogIn](https://www7.v1host.com/PGTA/Account.mvc/LogIn)
 

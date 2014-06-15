@@ -1,4 +1,4 @@
-# Windows VS2013
+## Windows VS2013
 
 1. Clone PGTA repo
 2. Clone SDKs repo at the same level as PGTA

@@ -1,2 +1,2 @@
 ## Composer Mockup
-![](https://www.dropbox.com/s/l9k48fxbiofp9dl/PGTA%20Mockup.png)
+![](http://keeferdavies.ca/pgta/PGTA%20Mockup.png)

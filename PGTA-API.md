@@ -8,7 +8,7 @@
 * Call `pgtaGetTrackData()`
 	* Retrieves info about the track such as info about the samples and groups 
 	* This info can be queried within the struct 
-* For each sample name defined in the track you need to bind some sample data to it
+* For each sample name defined in the track call `pgtaBindTrackSample` to bind some sample data to it
 * Create a context with `pgtaCreateContext()`
 	* Pass in a config 
 * Bind track to context with `pgtaBindTrack()`

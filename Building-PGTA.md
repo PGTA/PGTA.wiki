@@ -1,10 +1,22 @@
-## Windows VS2013
+## Clone PGTA Repositories 
 
-1. Clone PGTA repo
-2. Clone SDKs repo at the same level as PGTA ([https://github.com/SizzlingCalamari/SDKs](https://github.com/SizzlingCalamari/SDKs))
-3. Run PGTA/vs2013.bat to generate a VS2013 solution
-4. Open the VS2013 solution found in PGTA/src/build/
-5. Download track definition to PGTA/tracks/ from [ambient_rain.track](https://www.dropbox.com/s/3p6xgfpvd13gprj/ambient_rain.track)
-6. Download WAV files to PGTA/media/ from : [rainloop.wav](https://www.dropbox.com/s/gisgf406jd043kn/rainloop.wav) & [thunder.wav](https://www.dropbox.com/s/dq3n9fzkuauwtq0/thunder.wav)
-7. Launch build with VS
-8. NOTE: If OAL is not installed on your PC install it with: ([http://support.focus-home.fr/oalinst.exe](http://support.focus-home.fr/oalinst.exe))
+1. `git clone git@github.com:kt2davie/PGTA.git`
+1. `git submodule update --recursive --init`
+
+## Windows VS2013
+1. The PGTA build chain has a step that builds SDL2 which requires DirectX SDK
+1. Download and install DirectX SDK June 2010 release from [here](http://www.microsoft.com/en-ca/download/details.aspx?id=6812)
+1. `cd PGTA/src/premake/`
+1. Run vs2013.bat to generate a VS2013 solution
+1. Open the VS2013 solution found in `PGTA/src/premake/vs2013/PGTA.sln`
+1. Build PGTA with Visual Studio
+
+## Linux and Mac OSX
+1. Ensure all SDL dependencies are installed prior to building.
+  * Information about Linux dependencies can be found on the [SDL FAQ](http://wiki.libsdl.org/FAQLinux) 
+  * Information for both OS X and LINUX can be found in `PGTA/src/external/SDL2/docs/README-macosx.md` and   `PGTA/src/external/SDL2/docs/README-linux.md`
+1. Run `linux_gmake.sh` or `osx_gmake.sh`
+1. These scripts will build PGTA and all of the dependencies.
+
+## PGTA Binaries 
+1. PGTA binaries will be stored in `PGTA/bin/`

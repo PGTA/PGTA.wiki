@@ -1,6 +1,8 @@
-## Procedurally Generated Transitional Audio for Video Games
+## Procedurally Generated Transitional Audio
 
-The purpose of the proposed solution is to remove the need for using pre-recorded compositions as music in games. This is to be achieved by setting a multitude of sound-state parameters that will be used as input to an algorithm responsible for producing structured ambient music. The algorithm is dynamic because it would allow for transitions resulting from parameter changes. This means that the music it produces would be able to seamlessly respond to in-game events.
+Video games are a unique form of entertainment that require a high degree of user interaction. The nondeterministic nature of this interaction makes it difficult to synchronize gameplay with a soundtrack. Ambient audio is used in video games as a means of enhancing immersion, and having this ambient audio react to gameplay furthers this immersion. One way to achieve this level of integration between ambient audio and gameplay is to procedurally generate sound based on in-game events. Though this technique has been explored before by game developers, all of the work has been proprietary and thus not accessible to the public.
+
+PGTA provides an open-source solution to procedurally generate audio targeted towards integration with game engines. In addition to procedural generation of tracks using pre-recorded audio samples, PGTA also offers a means of dynamically transitioning between tracks. The PGTA engine also comes with a custom editor for PGTA projects providing an intuitive method to create tracks and transitions while requiring minimal technical skills. PGTA provides an easily accessible and user friendly approach to creating procedurally generated ambient audio.
 
 ## **Group members**
 
@@ -12,8 +14,7 @@ The purpose of the proposed solution is to remove the need for using pre-recorde
 ## HipChat
 [https://pgtagroup.hipchat.com](https://pgtagroup.hipchat.com)
 
-## Version One
-[https://www7.v1host.com/PGTA/Account.mvc/LogIn](https://www7.v1host.com/PGTA/Account.mvc/LogIn)
+## Wrecker Build Bot
+[PGTA Engine](https://app.wercker.com/#applications/54e2a59677795a6f61083e10)
 
-## Jenkins Build System
-[http://jenkins.keeferdavies.ca](http://jenkins.keeferdavies.ca)
+[PGTA Composer](https://app.wercker.com/#applications/54e62561b05d63312300049e)

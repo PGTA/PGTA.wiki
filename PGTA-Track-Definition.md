@@ -29,6 +29,7 @@ Proposed format for track definitions FBS:
     table Track
     {
         samples:[Sample];
+        groups:[Group];
     }
 
     root_type Track;

@@ -23,13 +23,19 @@ Proposed format for track definitions FBS:
     {
         groupName:string;
         uuid:UUID;
-        restrictions:[UUID];
+    }
+
+    table Restriction
+    {
+        group1:UUID;
+        group2:UUID;
     }
 
     table Track
     {
         samples:[Sample];
         groups:[Group];
+        restrictions:[Restriction];
     }
 
     root_type Track;

@@ -1,12 +1,7 @@
 Proposed format for track definitions FBS:
 
-    file_identifier "PGTA";
+file_identifier "PGTA";
     namespace PGTASchema;
-
-    table UUID
-    {
-        uuid:[byte];
-    }
 
     table Sample
     {
@@ -16,19 +11,19 @@ Proposed format for track definitions FBS:
         frequency:long;
         probability:float;
         volumeMultiplier:float = 1;
-        group:UUID;
+        group:string;
     }
 
     table Group
     {
-        groupName:string;
-        uuid:UUID;
+        name:string;
+        uuid:string;
     }
 
     table Restriction
     {
-        group1:UUID;
-        group2:UUID;
+        group1:string;
+        group2:string;
     }
 
     table Track
@@ -39,3 +34,4 @@ Proposed format for track definitions FBS:
     }
 
     root_type Track;
+

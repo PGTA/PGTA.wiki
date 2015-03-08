@@ -3,9 +3,10 @@
 1. `git clone git@github.com:kt2davie/PGTA.git`
 1. `git submodule update --recursive --init`
 
-## Windows VS2013
+## Windows VS2013 (requires Update 4)
 1. The PGTA build chain has a step that builds SDL2 which requires DirectX SDK
 1. Download and install DirectX SDK June 2010 release from [here](http://www.microsoft.com/en-ca/download/details.aspx?id=6812)
+1. Ensure the latest Visual Studio 2013 update is installed (currently Update 4).
 1. `cd PGTA/src/premake/`
 1. Run vs2013.bat to generate a VS2013 solution
 1. Open the VS2013 solution found in `PGTA/src/premake/vs2013/PGTA.sln`

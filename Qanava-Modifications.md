@@ -9,4 +9,5 @@
  * Right click on whitespace inside a node group and add group
 1. Center graph based on selected track (node group)
 1. Bounding oval for node groups
+1. Change auto layout to happen on mouse exit event instead of mouse move 
 1. Base of both models (TrackTreeModel, GraphModel)

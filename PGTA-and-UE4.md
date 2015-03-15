@@ -21,7 +21,7 @@ public class PGTA : ModuleRules
 
 ```
 
-Copy these files from the PGTA build/repo:
+Build PGTA in 64 bit, copy these files from the PGTA build/repo:
 * Engine/Source/ThirdParty/PGTA/PGTA/include/...
 * Engine/Source/ThirdParty/PGTA/PGTA/lib/PGTALib.dll
 * Engine/Source/ThirdParty/PGTA/PGTA/lib/PGTALib.lib

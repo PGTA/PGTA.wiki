@@ -7,10 +7,11 @@ file_identifier "PGTA";
     {
         name:string;
         defaultFile:string;
-        startTime:long = 0;
-        frequency:long;
+        startTime:float = 0;
+        period:float;
+        periodDeviation: float = 0;
         probability:float;
-        volumeMultiplier:float = 1;
+        volume:float = 0;
         group:string;
     }
 
@@ -34,4 +35,3 @@ file_identifier "PGTA";
     }
 
     root_type Track;
-

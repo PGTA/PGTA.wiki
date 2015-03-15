@@ -24,6 +24,7 @@ public class PGTA : ModuleRules
 * Engine/Source/ThirdParty/PGTA/PGTA/lib/PGTALib.lib
 * Engine/Source/ThirdParty/PGTA/PGTA/lib/PGTALib.pdb
 
+Create a new c++ project from the UE4 Editor...
 
 In your project directory:
 * MyProject/Binaries/Win64/PGTALib.dll

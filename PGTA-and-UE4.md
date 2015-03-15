@@ -1,3 +1,5 @@
+Not the ideal way to use PGTA in UE4, but it works for now.
+
 Engine/Source/ThirdParty/PGTA/PGTA.build.cs:
 ```
 using UnrealBuildTool;

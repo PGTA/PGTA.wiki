@@ -5,4 +5,4 @@
 * Samples imported into PGTA are assumed to be be high amplitude (this prevents loss of audio quality and prevents clipping)
 * L_db = 20 * log_10(p/p0) (p = output power, p0 = default sample volume)
 * Replace group schedule pools with a single shuffled sample index vector (saves on memory allocations, and will also prevent starvation in restrictions)
-* There is an implicit restrictions for all group pairs where both elements of the pair are the same group
+* There is an implicit restriction for all group pairs where both elements of the pair are the same group

@@ -1,3 +1,6 @@
-*  Period deviation should be less than the period length divided by two
-*  Playing a track without samples bound should just ignore the unbound samples
-*  Looping samples should not be part of a group
+* Period deviation should be less than the period length divided by two
+* Playing a track without samples bound should just ignore the unbound samples
+* Looping samples should not be part of a group
+* Samples within a group should share a common period (this isn't enforced but prevents sample starvation) 
+* Samples imported into PGTA are assumed to be be high amplitude (this prevents loss of audio quality and prevents clipping)
+* L_db = 20 * log_10(p/p0) (p = output power, p0 = default sample volume)

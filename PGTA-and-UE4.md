@@ -19,6 +19,7 @@ public class PGTA : ModuleRules
 
 ```
 
+Copy these files from the PGTA build/repo:
 * Engine/Source/ThirdParty/PGTA/PGTA/include/...
 * Engine/Source/ThirdParty/PGTA/PGTA/lib/PGTALib.dll
 * Engine/Source/ThirdParty/PGTA/PGTA/lib/PGTALib.lib

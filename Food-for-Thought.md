@@ -4,3 +4,4 @@
 * Samples within a group should share a common period (this isn't enforced but prevents sample starvation) 
 * Samples imported into PGTA are assumed to be be high amplitude (this prevents loss of audio quality and prevents clipping)
 * L_db = 20 * log_10(p/p0) (p = output power, p0 = default sample volume)
+* Replace group schedule pools with a single shuffled sample index vector (saves on memory allocations, and will also prevent starvation in restrictions)

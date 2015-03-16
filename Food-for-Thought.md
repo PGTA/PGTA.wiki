@@ -7,3 +7,4 @@
 * Replace group schedule pools with a single shuffled sample index vector (saves on memory allocations, and will also prevent starvation in restrictions)
 * There is an implicit restriction for all group pairs where both elements of the pair are the same group
 * Muted samples are not mixed, but still scheduled
+* Add a way to minimize consecutively playing the same sample within a group

@@ -4,7 +4,7 @@ Video games are a unique form of entertainment that require a high degree of use
 
 PGTA provides an open-source solution to procedurally generate audio targeted towards integration with game engines. In addition to procedural generation of tracks using pre-recorded audio samples, PGTA also offers a means of dynamically transitioning between tracks. The PGTA engine also comes with a custom editor for PGTA projects providing an intuitive method to create tracks and transitions while requiring minimal technical skills. PGTA provides an easily accessible and user friendly approach to creating procedurally generated ambient audio.
 
-## **Group members**
+## **Contributors**
 
 * Keefer Davies, kt2davie@uwaterloo.ca
 * Andrew Dawidek, apdawide@uwaterloo.ca

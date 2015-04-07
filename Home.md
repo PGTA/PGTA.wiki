@@ -8,10 +8,7 @@ PGTA provides an open-source solution to procedurally generate audio targeted to
 
 * Keefer Davies, kt2davie@uwaterloo.ca
 * Andrew Dawidek, apdawide@uwaterloo.ca
-* Jordan Cristiano, SizzlingCalamari
-
-## HipChat
-[https://pgtagroup.hipchat.com](https://pgtagroup.hipchat.com)
+* Jordan Cristiano, @SizzlingCalamari
 
 ## Wrecker Build Bot
 [PGTA Engine](https://app.wercker.com/#applications/54e2a59677795a6f61083e10)
